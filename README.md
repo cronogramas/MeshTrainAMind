@@ -1,5 +1,4 @@
 # PetGrama
-pet ascii interativo com ambiente de forma de educar saudavelmente.
 
 ## 🌐 Link do Site
 [Visite o PetGrama](https://petgrama.lovable.app)
