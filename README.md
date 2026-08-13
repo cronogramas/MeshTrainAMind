@@ -1,16 +1,16 @@
 # PetGrama
 
-## 🌐 Link do Site
+##  Link do Site
 [Visite o PetGrama](https://petgrama.lovable.app)
 
 ---
 
-## 📖 Sobre o Projeto
+##  Sobre o Projeto
 O **PetGrama** é um planejador gamificado que combina produtividade com diversão. Ele integra um **pet virtual em ASCII** que reage às suas ações diárias, transformando a organização da rotina em uma experiência interativa e motivadora.
 
 ---
 
-## ⚙️ Como Funciona
+##  Como Funciona
 
 ### 1. ASCII Pet
 - Um pet em ASCII aparece na tela e muda de estado (feliz, triste, dormindo, estudando) conforme suas interações.
@@ -38,7 +38,7 @@ O **PetGrama** é um planejador gamificado que combina produtividade com divers�
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 - **React** + **TypeScript**
 - **Tailwind CSS** + **shadcn/ui**
 - **Framer Motion** (animações)
@@ -47,12 +47,12 @@ O **PetGrama** é um planejador gamificado que combina produtividade com divers�
 
 ---
 
-## 🚀 Objetivo
+##  Objetivo
 Transformar a rotina diária em uma experiência divertida e motivadora, incentivando disciplina e foco através da gamificação.
 
 ---
 
-## 📌 Estrutura Simples
+##  Estrutura Simples
 O site segue uma pegada minimalista, inspirado no estilo **Google Sites**, com módulos claros e acessíveis:
 - Pet Planner
 - Tarefas Diárias
