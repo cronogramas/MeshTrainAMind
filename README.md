@@ -53,7 +53,6 @@ Transformar a rotina diária em uma experiência divertida e motivadora, incenti
 ---
 
 ##  Estrutura Simples
-O site segue uma pegada minimalista, inspirado no estilo **Google Sites**, com módulos claros e acessíveis:
 - Pet Planner
 - Tarefas Diárias
 - Timer de Foco
